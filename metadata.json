@@ -1,0 +1,6 @@
+{
+  "name": "IQ200",
+  "description": "Enterprise HR Assessment Web App for evaluating IT candidates through job-specific MCQ assessments with AI generation and candidate analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
